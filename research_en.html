@@ -179,34 +179,20 @@
         }
 
         .research-stats {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 0.5rem;
-          margin-bottom: 1.5rem;
+          margin-bottom: 1.4rem;
         }
 
-        .stat-chip {
-          background: rgba(255, 255, 255, 0.04);
-          border: 1px solid rgba(255, 255, 255, 0.08);
-          border-radius: 0.6rem;
-          padding: 0.5rem 0.85rem;
-        }
-
-        .stat-val {
-          display: block;
-          font-size: 1.05rem;
-          font-weight: 800;
-          color: #fff;
-          line-height: 1.2;
-        }
-
-        .stat-key {
-          display: block;
-          font-size: 0.7rem;
+        .metric-badge {
+          display: inline-block;
+          background: rgba(34, 211, 238, 0.1);
+          color: #67e8f9;
+          padding: 0.35rem 0.8rem;
+          border-radius: 6px;
+          font-size: 0.85rem;
           font-weight: 600;
-          letter-spacing: 0.05em;
-          text-transform: uppercase;
-          color: var(--text-sub);
+          margin-right: 0.5rem;
+          margin-bottom: 0.5rem;
+          border: 1px solid rgba(34, 211, 238, 0.24);
         }
 
         /* Diagram Panel */
@@ -422,17 +408,6 @@
             color: black;
         }
 
-        .btn-paper {
-          background: rgba(99, 102, 241, 0.12);
-          border: 1px solid rgba(99, 102, 241, 0.45);
-          color: #c7d2fe;
-        }
-
-        .btn-paper:hover {
-          background: var(--accent-color);
-          color: #fff;
-        }
-
         footer {
             border-top: 1px solid rgba(255, 255, 255, 0.05);
             padding: 3rem 0;
@@ -562,18 +537,8 @@
               training.
             </p>
             <div class="research-stats">
-              <div class="stat-chip">
-                <span class="stat-val">1 utterance</span>
-                <span class="stat-key">target speaker</span>
-              </div>
-              <div class="stat-chip">
-                <span class="stat-val">Non-parallel</span>
-                <span class="stat-key">training data</span>
-              </div>
-              <div class="stat-chip">
-                <span class="stat-val">IEEE Access ’23</span>
-                <span class="stat-key">published</span>
-              </div>
+              <span class="metric-badge">1 target utterance</span>
+              <span class="metric-badge">Non-parallel training</span>
             </div>
             <div class="research-links">
               <a href="https://www.amclab.kr/demo/perturbation_autovc/" target="_blank" class="btn-action btn-demo"><i
@@ -653,18 +618,8 @@
               embedding, so a new speaker needs <strong>no additional training</strong>.
             </p>
             <div class="research-stats">
-              <div class="stat-chip">
-                <span class="stat-val">seconds</span>
-                <span class="stat-key">reference audio</span>
-              </div>
-              <div class="stat-chip">
-                <span class="stat-val">Unseen</span>
-                <span class="stat-key">speaker condition</span>
-              </div>
-              <div class="stat-chip">
-                <span class="stat-val">Sensors ’23</span>
-                <span class="stat-key">published</span>
-              </div>
+              <span class="metric-badge">Seconds of reference audio</span>
+              <span class="metric-badge">No extra training</span>
             </div>
             <div class="research-links">
               <a href="https://www.amclab.kr/demo/zero_shot_gradtts/" target="_blank" class="btn-action btn-demo"><i
@@ -716,18 +671,8 @@
               one-to-many objective to audio yields representations that hold up at VoxCeleb scale.
             </p>
             <div class="research-stats">
-              <div class="stat-chip">
-                <span class="stat-val">Hard negative</span>
-                <span class="stat-key">mining focus</span>
-              </div>
-              <div class="stat-chip">
-                <span class="stat-val">VoxCeleb</span>
-                <span class="stat-key">benchmark</span>
-              </div>
-              <div class="stat-chip">
-                <span class="stat-val">Sensors ’24</span>
-                <span class="stat-key">published</span>
-              </div>
+              <span class="metric-badge">Confusable-speaker focus</span>
+              <span class="metric-badge">VoxCeleb scale</span>
             </div>
             <div class="research-links">
               <a href="https://github.com/CJchanghwan/speaker_recognition_framework/" target="_blank" class="btn-action btn-github"><i
@@ -803,24 +748,13 @@
               network required.
             </p>
             <div class="research-stats">
-              <div class="stat-chip">
-                <span class="stat-val">2.75</span>
-                <span class="stat-key">FAD (−64%)</span>
-              </div>
-              <div class="stat-chip">
-                <span class="stat-val">0.99</span>
-                <span class="stat-key">scene accuracy</span>
-              </div>
-              <div class="stat-chip">
-                <span class="stat-val">4.27</span>
-                <span class="stat-key">MOS scene fit</span>
-              </div>
+              <span class="metric-badge">FAD 2.75 (−64%)</span>
+              <span class="metric-badge">Scene accuracy 0.99</span>
+              <span class="metric-badge">MOS 4.27 (scene fit)</span>
             </div>
             <div class="research-links">
               <a href="https://jjj33325.github.io/sbcfm-demo/" target="_blank" class="btn-action btn-demo"><i
                   class="fas fa-play-circle me-2"></i>Demo</a>
-              <a href="https://ieeexplore.ieee.org/document/11778092" target="_blank" class="btn-action btn-paper"><i
-                  class="fas fa-file-lines me-2"></i>Paper</a>
             </div>
           </div>
         </div>

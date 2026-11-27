@@ -179,34 +179,20 @@
     }
 
     .research-stats {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.4rem;
     }
 
-    .stat-chip {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 0.6rem;
-      padding: 0.5rem 0.85rem;
-    }
-
-    .stat-val {
-      display: block;
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: #fff;
-      line-height: 1.2;
-    }
-
-    .stat-key {
-      display: block;
-      font-size: 0.7rem;
+    .metric-badge {
+      display: inline-block;
+      background: rgba(34, 211, 238, 0.1);
+      color: #67e8f9;
+      padding: 0.35rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
       font-weight: 600;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--text-sub);
+      margin-right: 0.5rem;
+      margin-bottom: 0.5rem;
+      border: 1px solid rgba(34, 211, 238, 0.24);
     }
 
     /* Diagram Panel */
@@ -422,17 +408,6 @@
       color: black;
     }
 
-    .btn-paper {
-      background: rgba(99, 102, 241, 0.12);
-      border: 1px solid rgba(99, 102, 241, 0.45);
-      color: #c7d2fe;
-    }
-
-    .btn-paper:hover {
-      background: var(--accent-color);
-      color: #fff;
-    }
-
     footer {
       border-top: 1px solid rgba(255, 255, 255, 0.05);
       padding: 3rem 0;
@@ -560,18 +535,8 @@
             문장만 있으면, 학습에서 본 적 없는 목소리로도 변환됩니다.
           </p>
           <div class="research-stats">
-            <div class="stat-chip">
-              <span class="stat-val">1 문장</span>
-              <span class="stat-key">목표 화자 음성</span>
-            </div>
-            <div class="stat-chip">
-              <span class="stat-val">Non-parallel</span>
-              <span class="stat-key">학습 데이터</span>
-            </div>
-            <div class="stat-chip">
-              <span class="stat-val">IEEE Access ’23</span>
-              <span class="stat-key">게재</span>
-            </div>
+            <span class="metric-badge">목표 화자 1문장</span>
+            <span class="metric-badge">Non-parallel 학습</span>
           </div>
           <div class="research-links">
             <a href="https://www.amclab.kr/demo/perturbation_autovc/" target="_blank" class="btn-action btn-demo"><i
@@ -651,18 +616,8 @@
             없이</strong> 바로 합성됩니다.
           </p>
           <div class="research-stats">
-            <div class="stat-chip">
-              <span class="stat-val">수 초</span>
-              <span class="stat-key">참조 음성</span>
-            </div>
-            <div class="stat-chip">
-              <span class="stat-val">Unseen</span>
-              <span class="stat-key">화자 조건</span>
-            </div>
-            <div class="stat-chip">
-              <span class="stat-val">Sensors ’23</span>
-              <span class="stat-key">게재</span>
-            </div>
+            <span class="metric-badge">참조 음성 수 초</span>
+            <span class="metric-badge">추가 학습 불필요</span>
           </div>
           <div class="research-links">
             <a href="https://www.amclab.kr/demo/zero_shot_gradtts/" target="_blank" class="btn-action btn-demo"><i
@@ -714,18 +669,8 @@
             흔들리지 않는 표현을 얻습니다.
           </p>
           <div class="research-stats">
-            <div class="stat-chip">
-              <span class="stat-val">Hard negative</span>
-              <span class="stat-key">집중 학습</span>
-            </div>
-            <div class="stat-chip">
-              <span class="stat-val">VoxCeleb</span>
-              <span class="stat-key">평가 데이터</span>
-            </div>
-            <div class="stat-chip">
-              <span class="stat-val">Sensors ’24</span>
-              <span class="stat-key">게재</span>
-            </div>
+            <span class="metric-badge">유사 화자 집중 분리</span>
+            <span class="metric-badge">VoxCeleb 규모 검증</span>
           </div>
           <div class="research-links">
             <a href="https://github.com/CJchanghwan/speaker_recognition_framework/" target="_blank" class="btn-action btn-github"><i
@@ -800,24 +745,13 @@
             제어합니다. score 네트워크 없이 ODE를 한 번 풀어 샘플링하므로 과정도 단순합니다.
           </p>
           <div class="research-stats">
-            <div class="stat-chip">
-              <span class="stat-val">2.75</span>
-              <span class="stat-key">FAD (−64%)</span>
-            </div>
-            <div class="stat-chip">
-              <span class="stat-val">0.99</span>
-              <span class="stat-key">장면 분류 정확도</span>
-            </div>
-            <div class="stat-chip">
-              <span class="stat-val">4.27</span>
-              <span class="stat-key">MOS 장면 적합도</span>
-            </div>
+            <span class="metric-badge">FAD 2.75 (−64%)</span>
+            <span class="metric-badge">장면 분류 정확도 0.99</span>
+            <span class="metric-badge">MOS 4.27 (장면 적합도)</span>
           </div>
           <div class="research-links">
             <a href="https://jjj33325.github.io/sbcfm-demo/" target="_blank" class="btn-action btn-demo"><i
                 class="fas fa-play-circle me-2"></i>Demo</a>
-            <a href="https://ieeexplore.ieee.org/document/11778092" target="_blank" class="btn-action btn-paper"><i
-                class="fas fa-file-lines me-2"></i>Paper</a>
           </div>
         </div>
       </div>
